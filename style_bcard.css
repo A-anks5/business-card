@@ -1,0 +1,98 @@
+body{
+    margin: 20px;
+}
+.avatar{
+    width: 150px;
+    border-radius: 5%;
+    border: 2px double #2a1b14;
+}
+.card{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0 auto;
+    background-color: #f5f2ef;
+    border: 2px solid #2a1b14;
+    border-radius: 9px;
+}
+.text{
+    text-align: center;
+    color: #2a1b14;
+}
+h3:hover{
+    animation: bounce 0.6s infinite;
+}
+.font{
+    text-shadow: 2px 2px 4px gray;
+}
+.name{
+    cursor: pointer;
+}
+.name span{
+    display: inline-block;
+    font-size: 28px;
+    font-weight: bold;
+}
+.name:hover span{
+    animation: bounce 0.8s ease-in-out infinite;
+}
+.name:hover span:nth-child(1){
+    animation-delay: 0s;
+}
+
+.name:hover span:nth-child(2){
+    animation-delay: 0.1s;
+}
+
+.name:hover span:nth-child(3){
+    animation-delay: 0.2s;
+}
+
+.name:hover span:nth-child(4){
+    animation-delay: 0.3s;
+}
+.name:hover span:nth-child(5){
+    animation-delay: 0.4s;
+}
+.name:hover span:nth-child(6){
+    animation-delay: 0.5s;
+}
+.name:hover span:nth-child(7){
+    animation-delay: 0.6s;
+}
+.name:hover span:nth-child(8){
+    animation-delay: 0.7s;
+}
+.name:hover span:nth-child(9){
+    animation-delay: 0.8s;
+}
+.name:hover span:nth-child(10){
+    animation-delay: 0.9s;
+}
+.name:hover span:nth-child(11){
+    animation-delay: 1.0s;
+}
+.name:hover span:nth-child(12){
+    animation-delay: 1.1s;
+}
+@keyframes bounce{
+    0%{
+        transform: translateY(0);
+    }
+
+    25%{
+        transform: translateY(-10px);
+    }
+
+    75%{
+        transform: translateY(5px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}
+.border-blue{
+    border: 1px dotted blue;
+}
